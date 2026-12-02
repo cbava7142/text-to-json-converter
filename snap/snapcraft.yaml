@@ -1,6 +1,7 @@
 name: text-to-json-converter
 title: Text to JSON Converter
 version: '1.0.0'
+license: MIT
 summary: Convert structured text to JSON from the desktop or command line
 description: |
   Text-to-JSON Converter parses structured text, nested blocks, tables, logs,
