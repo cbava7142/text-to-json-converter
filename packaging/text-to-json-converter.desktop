@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Text to JSON Converter
+Comment=Convert structured text to JSON
+Exec=text-to-json-gui
+TryExec=text-to-json-gui
+Icon=text-to-json-converter
+Terminal=false
+StartupNotify=true
+Categories=Development;Utility;
+Keywords=JSON;Text;Converter;Development;

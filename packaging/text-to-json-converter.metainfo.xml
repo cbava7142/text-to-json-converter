@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.cbava7142.text-to-json-converter</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="io.github.cbava7142">
+    <name>Umar Asif</name>
+  </developer>
+  <name>Text to JSON Converter</name>
+  <summary>Convert structured text to JSON</summary>
+  <description>
+    <p>
+      Convert key-value text, nested blocks, tables, logs, and JSON into
+      formatted JSON using the command line or desktop interface.
+    </p>
+  </description>
+  <launchable type="desktop-id">text-to-json-converter.desktop</launchable>
+  <provides>
+    <binary>text-to-json</binary>
+    <binary>text-to-json-gui</binary>
+  </provides>
+  <url type="homepage">https://github.com/cbava7142/text-to-json-converter</url>
+  <releases>
+    <release version="1.0.0" date="2026-12-02"/>
+  </releases>
+</component>

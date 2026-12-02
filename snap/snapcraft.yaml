@@ -1,0 +1,38 @@
+name: text-to-json-converter
+title: Text to JSON Converter
+version: '1.0.0'
+summary: Convert structured text to JSON from the desktop or command line
+description: |
+  Text-to-JSON Converter parses structured text, nested blocks, tables, logs,
+  and JSON. Use the command-line interface or the local desktop web interface.
+base: core24
+confinement: strict
+grade: stable
+icon: snap/gui/text-to-json-converter.svg
+
+apps:
+  text-to-json:
+    command: bin/text-to-json
+    aliases:
+      - text-to-json
+    plugs:
+      - home
+
+  text-to-json-gui:
+    command: bin/text-to-json-gui
+    desktop: meta/gui/text-to-json-converter.desktop
+    aliases:
+      - text-to-json-gui
+    plugs:
+      - desktop
+      - desktop-legacy
+      - opengl
+      - wayland
+      - x11
+      - network
+      - network-bind
+
+parts:
+  app:
+    plugin: python
+    source: .
